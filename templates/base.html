@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>{% block titulo %}Mi App{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/estilo.css') }}">
+</head>
+<body>
+<nav>
+<a href="{{ url_for('inicio') }}">Inicio</a>
+<a href="{{ url_for('acerca') }}">Acerca de</a>
+<a href="{{ url_for('contacto') }}">Contacto</a>
+</nav>
+<main>
+{% block contenido %}{% endblock %}
+</main>
+<footer>Programación Web · AEB-1055 · TecNM</footer>
+</body>
+</html>
